@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>듀티캘린더 개인정보처리방침</title>
+<style>
+  :root { --brand:#4f46e5; --text:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; line-height:1.72; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 22px; margin-bottom: 8px; }
+  .badge { display:inline-block; font-size:12px; font-weight:800; letter-spacing:.04em; color:#fff; background:linear-gradient(135deg,#6366f1,#4338ca); padding:5px 10px; border-radius:8px; }
+  h1 { font-size: 26px; letter-spacing: -.03em; margin: 14px 0 6px; }
+  .meta { color: var(--muted); font-size: 13.5px; }
+  h2 { font-size: 17px; letter-spacing: -.02em; margin: 30px 0 8px; }
+  p, li { font-size: 14.5px; color: #334155; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 20px; margin-top:14px; }
+  table { width:100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 9px 6px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-size: 12px; font-weight: 700; }
+  .ok { color:#047857; font-weight:800; }
+  .no { color:#be123c; font-weight:800; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); padding-top: 16px; }
+  a { color: var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">DUTY CALENDAR</span>
+    <h1>듀티캘린더 개인정보처리방침</h1>
+    <div class="meta">앱 이름: 듀티캘린더 (교대근무 근무표) · 패키지: kr.dutycalendar.app<br>시행일: 2026년 12월 10일 · 버전 1.0.0</div>
+  </header>
+
+  <div class="card">
+    <p><b>요약:</b> 듀티캘린더는 회원가입이 없고, 근무표·급여 기준·메모를 <b>이용자의 기기 안에만</b> 저장합니다. 서버로 보내는 개인정보가 없으며, 광고·분석 SDK를 사용하지 않습니다.</p>
+  </div>
+
+  <h2>1. 수집하는 정보</h2>
+  <table>
+    <tr><th>항목</th><th>수집 여부</th><th>설명</th></tr>
+    <tr><td>이름·전화번호·이메일</td><td class="no">수집 안 함</td><td>로그인/회원가입이 없습니다.</td></tr>
+    <tr><td>위치 정보</td><td class="no">수집 안 함</td><td>위치 권한을 요청하지 않습니다.</td></tr>
+    <tr><td>연락처·사진·파일</td><td class="no">수집 안 함</td><td>백업 파일은 이용자가 선택한 위치에 저장됩니다.</td></tr>
+    <tr><td>근무표·패턴·급여 기준·메모</td><td class="ok">기기에만 저장</td><td>앱 내부 저장소(localStorage)에 저장되며 외부로 전송되지 않습니다.</td></tr>
+    <tr><td>알림 권한</td><td class="ok">선택</td><td>근무 알람을 기기에서 표시하기 위해서만 사용합니다.</td></tr>
+    <tr><td>구매 여부</td><td class="ok">기기에만 저장</td><td>Google Play 결제 결과(이용권 보유)만 기기에 기록합니다.</td></tr>
+    <tr><td>광고 ID·기기 ID</td><td class="no">수집 안 함</td><td>광고 SDK가 없습니다.</td></tr>
+  </table>
+
+  <h2>2. 정보의 이용 목적</h2>
+  <ul>
+    <li>근무표 표시, 반복 패턴 계산, 야간·휴일·연장 수당 계산, 연차 잔여일 계산</li>
+    <li>근무 알람 표시 (이용자가 켠 경우)</li>
+    <li>이용자가 요청한 공유·백업 파일 생성</li>
+  </ul>
+
+  <h2>3. 보관 위치와 기간</h2>
+  <p>모든 데이터는 이용자 기기의 앱 저장소에 보관됩니다. 앱에서 <b>더보기 → 모든 데이터 초기화</b>를 실행하거나 앱을 삭제하면 즉시 삭제됩니다. 개발자는 해당 데이터에 접근할 수 없습니다.</p>
+
+  <h2>4. 제3자 제공 및 처리 위탁</h2>
+  <p>개발자는 이용자의 정보를 제3자에게 제공하지 않습니다. 다만 인앱 결제는 Google Play가 처리하며, 결제 정보(카드번호 등)는 Google 정책에 따라 Google이 처리합니다. 앱은 카드 정보를 저장하지 않습니다.</p>
+
+  <h2>5. 알림 권한</h2>
+  <p>근무 알람을 위해 알림 권한(Android 13 이상)과 정확한 알람 권한(Android 12 이상, 사용자 허용)을 요청할 수 있습니다. 허용하지 않아도 근무표·급여 기능은 모두 사용할 수 있으며, 이 경우 알람이 울리지 않거나 늦게 울릴 수 있습니다.</p>
+
+  <h2>6. 백업 파일</h2>
+  <p>이용자가 JSON/CSV 내보내기를 실행하면 파일이 생성되어 이용자가 선택한 앱(공유 대상)이나 저장 위치로 전달됩니다. 이 파일의 보관·공유는 전적으로 이용자의 책임입니다.</p>
+
+  <h2>7. 아동의 개인정보</h2>
+  <p>이 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
+
+  <h2>8. 이용자의 권리</h2>
+  <ul>
+    <li>언제든지 앱 내에서 근무표·패턴·설정을 수정하거나 삭제할 수 있습니다.</li>
+    <li>앱 삭제 시 기기에 저장된 모든 데이터가 삭제됩니다.</li>
+    <li>구매 복원은 앱의 프로 이용권 화면에서 실행할 수 있습니다.</li>
+  </ul>
+
+  <h2>9. 계산 결과의 성격</h2>
+  <p>급여 계산 결과는 입력한 시급·근무표를 기준으로 한 참고용 추정치이며 법적 효력이 없습니다. 실제 급여는 근로계약·취업규칙·회사 규정이 우선합니다.</p>
+
+  <h2>10. 방침 변경</h2>
+  <p>본 방침이 변경되면 앱 업데이트와 함께 이 페이지에 게시합니다. 중요한 변경은 시행일 7일 전에 안내합니다.</p>
+
+  <h2>11. 문의</h2>
+  <p>개발자: 듀티캘린더 · 이메일: <a href="mailto:6park9@naver.com">6park9@naver.com</a></p>
+
+  <footer>
+    본 개인정보처리방침은 듀티캘린더 앱(kr.dutycalendar.app)에 적용됩니다.<br>
+    시행일 2026-12-10 · © 2026 듀티캘린더
+  </footer>
+</div>
+</body>
+</html>
