@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공수 노트 개인정보처리방침</title>
+<meta name="description" content="공수 노트는 회원가입·서버 없이 기기 안에서만 기록하는 앱입니다. 어떤 기록도 외부로 전송하지 않습니다.">
+<style>
+  :root{
+    --bg:#0e1622; --card:#182231; --card2:#1f2a3b; --line:#2a3850;
+    --text:#e9eef7; --muted:#93a3ba; --muted2:#6d7f97; --amber:#f5a30b; --amber2:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:
+      radial-gradient(900px 420px at 50% -120px, #1a2b42 0%, rgba(14,22,34,0) 62%),
+      var(--bg);
+    color:var(--text); font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.7; font-size:15px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:44px 20px 72px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+  .logo{width:52px;height:52px;border-radius:15px;background:linear-gradient(150deg,#fbbf24,#f59e0b 55%,#d97706);
+    display:grid;place-items:center;color:#201503;flex:none;box-shadow:0 12px 28px -12px rgba(245,158,11,.6)}
+  .eyebrow{color:var(--amber);font-size:12.5px;font-weight:800;letter-spacing:.2px}
+  h1{font-size:26px;margin:2px 0 0;letter-spacing:-.6px}
+  .meta{color:var(--muted2);font-size:12.5px;margin:10px 0 26px}
+  .card{background:linear-gradient(160deg,var(--card2),var(--card) 70%);border:1px solid var(--line);
+    border-radius:18px;padding:20px 20px 18px;margin:14px 0}
+  h2{font-size:16px;margin:0 0 8px;letter-spacing:-.2px}
+  p{margin:0 0 10px;color:var(--muted)}
+  ul{margin:6px 0 10px;padding-left:20px;color:var(--muted)}
+  li{margin:3px 0}
+  b,strong{color:var(--text)}
+  .badge{display:inline-flex;align-items:center;gap:6px;background:rgba(245,158,11,.14);
+    border:1px solid rgba(245,158,11,.34);color:var(--amber2);border-radius:999px;
+    padding:4px 11px;font-size:12px;font-weight:800;margin-bottom:14px}
+  table{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:13.5px}
+  th,td{text-align:left;padding:9px 8px;border-top:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted2);font-weight:700;width:34%}
+  td{color:var(--text)}
+  a{color:var(--amber2);text-decoration:none;border-bottom:1px solid rgba(245,158,11,.35)}
+  .contact{background:rgba(245,158,11,.08);border-color:rgba(245,158,11,.3)}
+  footer{margin-top:26px;color:var(--muted2);font-size:12px;text-align:center}
+  @media (max-width:520px){.wrap{padding:30px 16px 60px}h1{font-size:22px}.card{padding:16px}}
+  @media print{body{background:#fff;color:#111}.card{background:#fff;border-color:#ddd}p,ul,td{color:#333}a{color:#111}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 17.5h18"/><path d="M5 17.5a7 7 0 0 1 14 0"/><path d="M12 10.5V7.2"/><path d="M9.4 7.6c0-1.6 1.1-2.8 2.6-2.8s2.6 1.2 2.6 2.8"/>
+      </svg>
+    </div>
+    <div>
+      <div class="eyebrow">현장 일당 기록장</div>
+      <h1>공수 노트 개인정보처리방침</h1>
+    </div>
+  </header>
+
+  <div class="badge">수집 없음 · 서버 없음 · 100% 온디바이스</div>
+  <p class="meta">시행일: 2026년 12월 11일 · 버전 1.0 · 앱 패키지 <b>kr.gongsunote.app</b></p>
+
+  <div class="card">
+    <h2>1. 한 줄 요약</h2>
+    <p><b>공수 노트</b>는 회원가입과 로그인이 없고, 어떤 서버와도 통신하지 않습니다.
+    입력한 현장·공수·단가·금액·메모는 <b>사용자의 기기 안 저장소에만</b> 저장되며,
+    개발자나 제3자에게 전송·수집되지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. 처리하는 정보</h2>
+    <p>앱이 기기 안에서만 저장하는 정보는 다음과 같으며, 모두 앱 기능 제공을 위한 것입니다.</p>
+    <table>
+      <tr><th>현장 정보</th><td>현장 이름, 기본 단가</td></tr>
+      <tr><th>기록</th><td>날짜, 현장, 공수, 단가, 금액, 입금 여부, 휴무 여부, 메모</td></tr>
+      <tr><th>설정</th><td>테마, 월급날, 화면 상태, 구매(PRO) 여부</td></tr>
+    </table>
+    <p>이름·전화번호·이메일·위치·연락처·사진·광고 식별자 등 <b>개인을 식별할 수 있는 정보는 수집하지 않습니다.</b></p>
+  </div>
+
+  <div class="card">
+    <h2>3. 전송·공유</h2>
+    <ul>
+      <li>기록을 외부 서버로 전송하지 않습니다. 앱에는 분석·광고 SDK가 포함되어 있지 않습니다.</li>
+      <li>제3자에게 정보를 판매·제공·공유하지 않습니다.</li>
+      <li>CSV·JSON 내보내기와 정산 문구 복사는 <b>사용자가 직접 실행할 때만</b> 기기 안에서 파일이나 클립보드로 만들어집니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>4. 인앱 결제</h2>
+    <p>공수 노트 PRO(평생 이용권 1회 결제, 6,900원)는 <b>Google Play 결제</b>로 처리됩니다.
+    카드 정보 등 결제 수단 정보는 Google Play가 처리하며, 앱은 이를 보거나 저장하지 않습니다.
+    구매 여부(권한)만 기기와 Google Play를 통해 확인합니다.
+    Google의 개인정보 처리에 대해서는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. 보관과 삭제</h2>
+    <ul>
+      <li>기록은 앱을 삭제하거나 앱의 <b>설정 → 전체 기록 삭제</b>를 실행하면 기기에서 삭제됩니다.</li>
+      <li>개발자는 기록의 사본을 보관하지 않으므로, 삭제 후에는 복구할 수 없습니다. 필요한 경우 JSON 백업을 권장합니다.</li>
+      <li>백업·CSV 파일은 사용자가 공유 시트에서 고른 위치(기기 저장소·드라이브 등)에만 저장되며, 앱이 파일을 서버로 보내지 않습니다.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>6. 권한</h2>
+    <table>
+      <tr><th>INTERNET</th><td>앱 화면(웹 자산)을 기기 안에서 불러오기 위한 기본 권한입니다. 기록을 전송하는 데 사용하지 않습니다.</td></tr>
+      <tr><th>com.android.vending.BILLING</th><td>Google Play 인앱 결제(평생 이용권) 처리에만 사용합니다.</td></tr>
+    </table>
+    <p>카메라·위치·연락처·저장소·알림 권한은 요청하지 않습니다.</p>
+  </div>
+
+  <div class="card">
+    <h2>7. 아동</h2>
+    <p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p>
+  </div>
+
+  <div class="card contact">
+    <h2>8. 문의</h2>
+    <p>개인정보처리방침에 대한 문의는 아래로 보내주세요.</p>
+    <p><b>이메일</b> <a href="mailto:6park9@naver.com">6park9@naver.com</a><br>
+    <b>앱</b> 공수 노트 (kr.gongsunote.app)</p>
+  </div>
+
+  <div class="card">
+    <h2>9. 방침 변경</h2>
+    <p>법령이나 앱 기능 변경으로 방침이 바뀌면 앱 업데이트와 함께 이 페이지에 게시합니다.
+    중요한 변경이 있는 경우 시행일을 갱신합니다.</p>
+  </div>
+
+  <footer>© 2026 공수 노트 · 이 방침은 2026년 12월 11일부터 적용됩니다.</footer>
+</div>
+</body>
+</html>
